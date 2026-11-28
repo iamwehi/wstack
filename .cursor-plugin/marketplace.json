@@ -1,0 +1,17 @@
+{
+  "name": "wstack",
+  "owner": {
+    "name": "iamwehi"
+  },
+  "metadata": {
+    "description": "wehi's Cursor plugin marketplace",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "wstack",
+      "source": "wstack",
+      "description": "wehi's Cursor skills and subagents (Rust-hardened workflows, investigation, and principles)."
+    }
+  ]
+}

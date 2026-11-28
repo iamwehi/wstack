@@ -1,0 +1,21 @@
+{
+  "name": "wstack",
+  "displayName": "wstack",
+  "version": "0.1.0",
+  "description": "wehi's Cursor skills and subagents (Rust-hardened workflows, investigation, and principles).",
+  "author": {
+    "name": "iamwehi"
+  },
+  "homepage": "https://github.com/iamwehi/wstack",
+  "repository": "https://github.com/iamwehi/wstack",
+  "license": "GPL-3.0-only",
+  "category": "developer-tools",
+  "tags": [
+    "rust",
+    "workflow",
+    "principles",
+    "review"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}
